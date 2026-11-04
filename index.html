@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kristofer Gerard B. Bayon-on — IT Student & Backend Developer portfolio. Specializing in database management, web technologies, and systems development." />
+  <meta name="keywords" content="Kristofer Gerard Bayon-on, IT Student, Portfolio, Database, Web Developer, Cebu Technological University" />
+  <meta name="author" content="Kristofer Gerard B. Bayon-on" />
+  <title>Kristofer Gerard | IT Student & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       CUSTOM CURSOR
+  ========================================================= -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- =========================================================
+       BACKGROUND PARTICLES
+  ========================================================= -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- =========================================================
+       NAVIGATION
+  ========================================================= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo">
+        <span class="logo-bracket">&lt;</span>KG<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"   class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills"  class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#contact"  class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =========================================================
+       HERO SECTION
+  ========================================================= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-glow glow-1"></div>
+    <div class="hero-bg-glow glow-2"></div>
+    <div class="hero-bg-glow glow-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Internship
+      </div>
+
+      <div class="hero-avatar" id="hero-avatar">
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-inner">
+          <img src="picture.jpg" alt="Kristofer Gerard B. Bayon-on" class="avatar-photo" />
+        </div>
+      </div>
+
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">
+        <span class="name-first">Kristofer Gerard</span>
+        <span class="name-last">B. Bayon-on</span>
+      </h1>
+
+      <div class="hero-typewriter">
+        <span class="typewriter-prefix">I'm a </span>
+        <span class="typewriter-text" id="typewriter"></span>
+        <span class="typewriter-cursor">|</span>
+      </div>
+
+      <p class="hero-tagline">
+        IT student at <span class="highlight">Cebu Technological University</span> passionate about
+        building efficient backend systems, database solutions, and web technologies.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="btn-projects">
+          <span>View My Work</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-secondary" id="btn-contact">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">3+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">8+</span>
+          <span class="stat-label">Skills</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">2+</span>
+          <span class="stat-label">Years Study</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       ABOUT SECTION
+  ========================================================= -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 — About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            Motivated and detail-oriented <strong>Information Technology student</strong> from
+            Cebu Technological University, eager to apply hands-on experience in a real-world setting.
+          </p>
+          <p>
+            I'm seeking an internship opportunity where I can contribute to <em>software logic development</em>,
+            <em>database management</em>, <em>web technologies</em>, and <em>data entry</em>. I thrive on
+            solving technical problems and collaborating with teams to deliver high-quality systems.
+          </p>
+          <p>
+            My academic journey has given me a solid foundation in backend development, SQL, and system architecture.
+            I bring a methodical approach to every project — whether it's designing database schemas,
+            writing backend logic, or integrating systems.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">📍</span>
+              <span>Cebu City, Cebu, Philippines</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🎓</span>
+              <span>BSIT Student, CTU Main Campus</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">📧</span>
+              <span>bayononkristofergerard12@gmail.com</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">📱</span>
+              <span>09924910640</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual reveal">
+          <div class="code-card">
+            <div class="code-card-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">profile.json</span>
+            </div>
+            <div class="code-card-body">
+              <pre><code>{
+  <span class="code-key">"name"</span>: <span class="code-string">"Kristofer Gerard"</span>,
+  <span class="code-key">"role"</span>: <span class="code-string">"IT Student"</span>,
+  <span class="code-key">"university"</span>: <span class="code-string">"CTU - Main Campus"</span>,
+  <span class="code-key">"course"</span>: <span class="code-string">"BSIT"</span>,
+  <span class="code-key">"since"</span>: <span class="code-number">2023</span>,
+  <span class="code-key">"focus"</span>: [
+    <span class="code-string">"Backend Dev"</span>,
+    <span class="code-string">"Database Management"</span>,
+    <span class="code-string">"Systems Logic"</span>
+  ],
+  <span class="code-key">"status"</span>: <span class="code-string">"Open to Internship"</span>,
+  <span class="code-key">"passion"</span>: <span class="code-string">"Building reliable systems"</span>
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SKILLS SECTION
+  ========================================================= -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 — Skills</span>
+        <h2 class="section-title">What I Know</h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal" id="skill-db">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/>
+              <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">Database Management</h3>
+          <p class="skill-desc">Designing schemas, writing optimized SQL queries, and managing relational databases for robust data integrity.</p>
+          <div class="skill-tags">
+            <span class="tag">SQL</span><span class="tag">Schema Design</span><span class="tag">Query Optimization</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" id="skill-web">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">Web Development</h3>
+          <p class="skill-desc">Building structured, styled web interfaces using HTML & CSS with clean, maintainable code.</p>
+          <div class="skill-tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" id="skill-csharp">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">C# & Systems Logic</h3>
+          <p class="skill-desc">Implementing backend logic, server-side processing, and system workflows using C# and structured programming.</p>
+          <div class="skill-tags">
+            <span class="tag">C#</span><span class="tag">OOP</span><span class="tag">Backend Logic</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" id="skill-data">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/>
+              <line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/>
+              <line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">Data Entry & Management</h3>
+          <p class="skill-desc">Accurate data processing, validation, and management ensuring consistent, high-quality records.</p>
+          <div class="skill-tags">
+            <span class="tag">Data Validation</span><span class="tag">Records Management</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" id="skill-research">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">User Research</h3>
+          <p class="skill-desc">Gathering requirements and understanding user needs to build systems that solve real-world problems effectively.</p>
+          <div class="skill-tags">
+            <span class="tag">Requirements Analysis</span><span class="tag">UX Thinking</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" id="skill-collab">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">Team Collaboration</h3>
+          <p class="skill-desc">Working seamlessly with multidisciplinary teams to integrate frontend and backend components efficiently.</p>
+          <div class="skill-tags">
+            <span class="tag">Teamwork</span><span class="tag">Communication</span><span class="tag">Integration</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" id="skill-problem">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">Problem Solving</h3>
+          <p class="skill-desc">Breaking down complex technical challenges into structured, logical, and efficient solutions.</p>
+          <div class="skill-tags">
+            <span class="tag">Analytical Thinking</span><span class="tag">Debugging</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" id="skill-testing">
+          <div class="skill-icon-wrap">
+            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="9 11 12 14 22 4"/>
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+            </svg>
+          </div>
+          <h3 class="skill-name">Systems Logic & Testing</h3>
+          <p class="skill-desc">Validating system behavior, ensuring data consistency, and improving performance through structured testing.</p>
+          <div class="skill-tags">
+            <span class="tag">Testing</span><span class="tag">Systems Logic</span><span class="tag">QA</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PROJECTS SECTION
+  ========================================================= -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 — Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card reveal" id="project-workflow">
+          <div class="project-card-inner">
+            <div class="project-visual">
+              <div class="project-mockup mockup-blue">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-line long"></div>
+                  <div class="mockup-line medium"></div>
+                  <div class="mockup-blocks">
+                    <div class="mockup-block"></div>
+                    <div class="mockup-block"></div>
+                    <div class="mockup-block"></div>
+                  </div>
+                  <div class="mockup-line short"></div>
+                  <div class="mockup-line medium"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-number">01</div>
+              <h3 class="project-title">Workflow Order & Production Tracking System</h3>
+              <p class="project-desc">
+                Engineered the core backend architecture and database queries for tracking orders and production workflows.
+                Implemented data validation and server-side processing to guarantee data consistency and system performance.
+              </p>
+              <ul class="project-bullets">
+                <li>Core backend architecture & database queries</li>
+                <li>Data validation & server-side processing</li>
+                <li>Frontend-backend SQL integration</li>
+              </ul>
+              <div class="project-tech">
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">C#</span>
+                <span class="tech-tag">Backend</span>
+                <span class="tech-tag">Database Design</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card reveal" id="project-appointment">
+          <div class="project-card-inner">
+            <div class="project-visual">
+              <div class="project-mockup mockup-purple">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-calendar">
+                    <div class="cal-row">
+                      <div class="cal-cell active"></div>
+                      <div class="cal-cell"></div>
+                      <div class="cal-cell highlight"></div>
+                    </div>
+                    <div class="cal-row">
+                      <div class="cal-cell"></div>
+                      <div class="cal-cell highlight"></div>
+                      <div class="cal-cell"></div>
+                    </div>
+                    <div class="cal-row">
+                      <div class="cal-cell highlight"></div>
+                      <div class="cal-cell"></div>
+                      <div class="cal-cell active"></div>
+                    </div>
+                  </div>
+                  <div class="mockup-line medium"></div>
+                  <div class="mockup-line short"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-number">02</div>
+              <h3 class="project-title">Commercial Appointment Scheduling & Inventory Tracking System</h3>
+              <p class="project-desc">
+                Developed backend processing algorithms handling appointment booking states and inventory deduction logic.
+                Wrote structured database routines to monitor stock levels and log transactional sales history accurately.
+              </p>
+              <ul class="project-bullets">
+                <li>Appointment booking state algorithms</li>
+                <li>Inventory deduction & stock monitoring</li>
+                <li>Optimized query & logic flow for fast retrieval</li>
+              </ul>
+              <div class="project-tech">
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">C#</span>
+                <span class="tech-tag">Inventory Logic</span>
+                <span class="tech-tag">Scheduling</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" id="project-enrollment">
+          <div class="project-card-inner">
+            <div class="project-visual">
+              <div class="project-mockup mockup-teal">
+                <div class="mockup-bar"></div>
+                <div class="mockup-content">
+                  <div class="mockup-form">
+                    <div class="form-field"></div>
+                    <div class="form-field short"></div>
+                    <div class="form-row">
+                      <div class="form-btn"></div>
+                      <div class="form-btn alt"></div>
+                    </div>
+                  </div>
+                  <div class="mockup-line long"></div>
+                  <div class="mockup-line medium"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-number">03</div>
+              <h3 class="project-title">Academic Enrollment & Course Management System</h3>
+              <p class="project-desc">
+                Developed web application logic for course selection, schedule validation, and student registration workflows.
+                Implemented backend approval processes and updated database schemas for student academic records.
+              </p>
+              <ul class="project-bullets">
+                <li>Course selection & schedule validation logic</li>
+                <li>Backend approval process & database schemas</li>
+                <li>Data validation for course assignments</li>
+              </ul>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Web App</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       EDUCATION SECTION
+  ========================================================= -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 — Education</span>
+        <h2 class="section-title">My Background</h2>
+      </div>
+
+      <div class="education-timeline">
+        <div class="timeline-track"></div>
+
+        <div class="timeline-item reveal" id="edu-ctu">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="edu-header">
+              <div class="edu-icon">🎓</div>
+              <div class="edu-title-block">
+                <h3 class="edu-school">Cebu Technological University</h3>
+                <span class="edu-campus">Main Campus</span>
+              </div>
+              <div class="edu-date">Aug 2023 — Present</div>
+            </div>
+            <p class="edu-degree">Bachelor of Science in Information Technology</p>
+            <div class="edu-courses">
+              <p class="courses-label">Relevant Coursework:</p>
+              <div class="courses-tags">
+                <span class="course-tag">Web Systems & Technologies</span>
+                <span class="course-tag">Database Management Systems</span>
+                <span class="course-tag">Data Structures & Algorithms</span>
+                <span class="course-tag">Systems Integration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACT SECTION
+  ========================================================= -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 — Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">I'm currently open to internship opportunities. Feel free to reach out!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card reveal" id="contact-email">
+          <div class="contact-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <h3 class="contact-label">Email</h3>
+          <a href="mailto:bayononkristofergerard12@gmail.com" class="contact-value">
+            bayononkristofergerard12@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-card reveal" id="contact-phone">
+          <div class="contact-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.37 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 5.55 5.55l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <h3 class="contact-label">Phone</h3>
+          <a href="tel:+639924910640" class="contact-value">09924910640</a>
+        </div>
+
+        <div class="contact-card reveal" id="contact-linkedin">
+          <div class="contact-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+          </div>
+          <h3 class="contact-label">LinkedIn</h3>
+          <a href="https://www.linkedin.com/in/kristofer-gerard-bayon-on-760250296" target="_blank" rel="noopener noreferrer" class="contact-value">
+            kristofer-gerard-bayon-on
+          </a>
+        </div>
+
+        <div class="contact-card reveal" id="contact-facebook">
+          <div class="contact-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </div>
+          <h3 class="contact-label">Facebook</h3>
+          <a href="https://www.facebook.com/kristofergerard" target="_blank" rel="noopener noreferrer" class="contact-value">
+            kristofergerard
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-cta reveal">
+        <p>Interested in working together?</p>
+        <a href="mailto:bayononkristofergerard12@gmail.com" class="btn btn-primary btn-large" id="btn-email">
+          <span>Send Me an Email</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>KG<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-text">
+          Designed & built by <strong>Kristofer Gerard B. Bayon-on</strong>
+        </p>
+        <p class="footer-copy">© 2026 · All rights reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
